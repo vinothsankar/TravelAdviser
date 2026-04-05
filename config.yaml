@@ -1,0 +1,20 @@
+# Travel Adviser Bot Configuration
+providers:
+  redbus:
+    enabled: true
+    transport_type: bus
+  setc:
+    enabled: true
+    transport_type: bus
+  irctc:
+    enabled: true
+    transport_type: train
+
+transport_types:
+  - bus
+  - train
+
+currency: INR
+
+# Max characters for Telegram message (hard limit is 4096)
+max_message_length: 4000
